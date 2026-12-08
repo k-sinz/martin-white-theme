@@ -1,7 +1,3 @@
-# Martin's OLED Black Theme
+# Martin White Theme
 
-![Icon](./icon.png)
-
-Opinionated OLED black theme based on Dark Modern. With colorful token colors.
-
-VS Marketplace Link: <https://marketplace.visualstudio.com/items?itemName=martinkozle.martin-oled-black-theme>
+Custom white, yes white, VSCode theme, based on Martin's OLED black theme, keeping the exact same highlighting colors.
